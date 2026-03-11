@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "271675777606",
+    "project_id": "minikahoot-7a40f",
+    "storage_bucket": "minikahoot-7a40f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:271675777606:android:b5cce9cf772bbc7ca26047",
+        "android_client_info": {
+          "package_name": "com.example.minikahoot_teacher"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCzhgdYsLQKOQz2MmXmurwYJuaFY9rMif0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
